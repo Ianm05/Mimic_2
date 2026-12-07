@@ -354,7 +354,8 @@ section.content {
   overflow: hidden;            /* keeps the leaves inside their section */
 }
 
-/* The branch itself: decorative only, behind the content, not clickable */
+/* The branch itself, with the leaf picture built right into the CSS.
+   No image file needed. Replace your existing section.content::before rule with this. */
 section.content::before {
   content: "";
   position: absolute;
@@ -362,7 +363,7 @@ section.content::before {
   right: -30px;
   width: 260px;
   height: 260px;
-  background: url("images/leaf-branch.svg") no-repeat center / contain;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cdefs%3E%3Cpath id='l' d='M0 0C14-16 40-17 58 0C40 17 14 16 0 0Z'/%3E%3C/defs%3E%3Cpath d='M18 228C70 170 120 120 222 18' stroke='%232f6e3b' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Cg fill='%232f6e3b'%3E%3Cg transform='translate(48 197) rotate(-95) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.55'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(62 182) rotate(5) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.75'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(92 152) rotate(-100) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.75'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(110 135) rotate(0) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.55'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(140 106) rotate(-105) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.6'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(160 87) rotate(-8) scale(1)'%3E%3Cuse href='%23l' fill-opacity='0.8'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(190 56) rotate(-110) scale(0.8)'%3E%3Cuse href='%23l' fill-opacity='0.7'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(206 38) rotate(-20) scale(0.7)'%3E%3Cuse href='%23l' fill-opacity='0.6'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3Cg transform='translate(222 18) rotate(-45) scale(0.6)'%3E%3Cuse href='%23l' fill-opacity='0.85'/%3E%3Cpath d='M0 0H50' stroke='%232f6e3b' stroke-width='1.6'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain;
   opacity: 0.14;
   pointer-events: none;
   z-index: 0;
